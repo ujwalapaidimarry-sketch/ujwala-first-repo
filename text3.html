@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav-container {
+            background-color: bisque;
+            padding: 20px;
+            max-width: fit-content;
+            display: flex;
+            place-self: end;
+            font-size: 20px;
+        }
+
+        .container {
+            background: linear-gradient(90deg, blue, rgb(125, 127, 226));
+            border-radius: 30px;
+            padding: 50px;
+            color: black;
+            font-size: 2rem;
+            background-size: 200% 200%;
+            animation: motion 5s ease infinite, morph 5s ease-in-out infinite, waveMove 5s ease infinite;
+            background-position: value;
+            background-image: url('leaf.jpg');
+        }
+
+        .ujwala {
+
+            background-repeat: no-repeat;
+            text-align: right;
+            animation: motion 2s ease infinite, morph 2s ease-in-out infinite, waveMove 2s ease infinite;
+            border-radius: 50px;
+            background-size: 100% 100%;
+
+        }
+
+        @keyframes motion {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes morph {
+            0% {
+                border-radius: 0% 50%;
+            }
+
+            50% {
+                border-radius: 100% 50%;
+            }
+
+            100% {
+                border-radius: 0% 50%;
+            }
+        }
+
+        @keyframes waveMove {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <p class="para1">para</p>
+        <p class="para2">para</p>
+        <p class="para3">para</p>
+        <p class="para4">para</p>
+        <p class="para5">para</p>
+        <p class="para6">para</p>
+        <p class="para7">para</p>
+        <p class="para8">para</p>
+        <p class="para9">para</p>
+
+
+        <div class="ujwala">
+            <img src="anime.jpg">
+        </div>
+
+
+        <div class="nav-container">
+            <nav>
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Content">Content</a>
+                <a href="#Help">Help</a>
+            </nav>
+
+
+        </div>
+    </div>
+</body>
+
+</html>
